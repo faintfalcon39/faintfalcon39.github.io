@@ -1,0 +1,786 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>yy322top免费电影_在线高清影视观看指南_免费电影资源推荐</title>
+<meta name="description" content="yy322top免费电影为用户整理高清影视在线观看指南，涵盖热门影片推荐、观影技巧与资源说明，帮助影迷快速找到想看的免费电影内容。">
+<meta name="keywords" content="yy322top免费电影,免费电影,高清影视,在线观影,电影推荐">
+<link rel="canonical" href="https://yy322top.example.com/">
+<meta property="og:title" content="yy322top免费电影_在线高清影视观看指南">
+<meta property="og:description" content="整理高清影视在线观看指南与热门影片推荐，帮助影迷快速找到想看的免费电影内容。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f4e79;
+  --brand-2:#2e86c1;
+  --accent:#e67e22;
+  --ink:#1b2a38;
+  --muted:#5c6b7a;
+  --line:#dde5ee;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(24,52,88,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{text-decoration:underline;outline:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.container{width:min(1160px,92vw);margin:0 auto}
+
+/* 顶栏 */
+.topbar{background:#153a5b;color:#cfe2f4;font-size:.82rem}
+.topbar .container{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.45rem 0;flex-wrap:wrap}
+.topbar span{opacity:.9}
+
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.32rem;font-weight:800;color:var(--brand);letter-spacing:.5px;display:flex;align-items:center;gap:.5rem}
+.logo::before{content:"";width:12px;height:26px;border-radius:4px;background:linear-gradient(180deg,var(--brand-2),var(--brand))}
+.logo:hover{text-decoration:none}
+nav ul{display:flex;list-style:none;gap:1.4rem;align-items:center}
+nav a{color:var(--ink);font-size:.95rem;font-weight:500;padding:.25rem 0;border-bottom:2px solid transparent}
+nav a:hover,nav a:focus{color:var(--brand-2);border-bottom-color:var(--brand-2);text-decoration:none}
+.nav-toggle{display:none;background:var(--brand);color:#fff;border:none;border-radius:8px;padding:.45rem .7rem;font-size:1rem;cursor:pointer}
+.nav-toggle:active{transform:scale(.97)}
+
+/* Hero */
+.hero{
+  background:linear-gradient(135deg,#153a5b 0%,#1f4e79 55%,#2e86c1 100%);
+  color:#fff;padding:3.4rem 0 3rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-30%;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,rgba(230,126,34,.35),transparent 65%);
+}
+.hero .container{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.6rem,3.4vw,2.5rem);line-height:1.35;margin-bottom:1rem;font-weight:800}
+.hero p{color:#d8e8f6;margin-bottom:1.4rem;max-width:34rem}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.hero-tags span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);padding:.25rem .75rem;border-radius:999px;font-size:.82rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:2px solid transparent;cursor:pointer;transition:.22s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#cf6d14;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff;margin-left:.7rem}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none}
+.hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(4px)}
+.hero-card h3{font-size:1rem;margin-bottom:.8rem;color:#fff}
+.hero-card ul{list-style:none;font-size:.9rem;color:#dcecf9}
+.hero-card li{padding:.4rem 0;border-bottom:1px dashed rgba(255,255,255,.2)}
+.hero-card li:last-child{border-bottom:none}
+
+/* 通用 section */
+section{padding:3.2rem 0}
+section:nth-of-type(even){background:#fff}
+.section-head{text-align:center;margin-bottom:2.2rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);color:var(--brand);margin-bottom:.5rem}
+.section-head p{color:var(--muted);max-width:44rem;margin:0 auto;font-size:.95rem}
+
+/* 网格 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(24,52,88,.14)}
+.card h3{font-size:1.05rem;color:var(--brand);margin-bottom:.55rem}
+.card p{font-size:.92rem;color:var(--muted)}
+.card .tag{display:inline-block;font-size:.75rem;background:#eaf2fa;color:var(--brand-2);padding:.15rem .6rem;border-radius:999px;margin-bottom:.6rem}
+
+/* 影视卡片列表 */
+.poster-list{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.poster{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.25s;position:relative}
+.poster:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.poster figure{aspect-ratio:3/4;overflow:hidden;background:#dbe7f2}
+.poster figure img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.poster:hover figure img{transform:scale(1.06)}
+.poster .p-body{padding:.8rem .9rem 1rem}
+.poster h3{font-size:.98rem;color:var(--ink);margin-bottom:.3rem}
+.poster p{font-size:.8rem;color:var(--muted)}
+.poster .fav{
+  position:absolute;top:.6rem;right:.6rem;background:rgba(255,255,255,.9);border:none;
+  width:2.1rem;height:2.1rem;border-radius:50%;cursor:pointer;font-size:1rem;line-height:1;
+  display:flex;align-items:center;justify-content:center;color:#b3c0cd;transition:.2s;
+}
+.poster .fav.on{color:var(--accent);background:#fff}
+
+/* 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-bottom:1.8rem}
+.filters button{
+  background:#fff;border:1px solid var(--line);color:var(--muted);border-radius:999px;
+  padding:.4rem 1.05rem;font-size:.88rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.filters button:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.filters button.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* 搜索 */
+.search-box{display:flex;max-width:520px;margin:0 auto 1.6rem;gap:.5rem}
+.search-box input{
+  flex:1;padding:.7rem 1rem;border:1px solid var(--line);border-radius:999px;font-size:.95rem;font-family:inherit;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(46,134,193,.15)}
+.search-box button{
+  background:var(--brand);color:#fff;border:none;border-radius:999px;padding:.7rem 1.4rem;
+  font-size:.95rem;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.search-box button:hover{background:#153a5b}
+.search-hint{text-align:center;font-size:.88rem;color:var(--muted);min-height:1.4rem}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:10px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;font-size:.98rem;
+  font-weight:600;color:var(--ink);padding:1rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f4f7fb}
+.faq-q .ico{color:var(--brand-2);font-size:1.1rem;transition:transform .25s;flex:none}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem}
+.faq-a p{padding:.4rem 0 1rem;font-size:.92rem;color:var(--muted)}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;margin-top:2.2rem}
+.stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:1rem .5rem;color:#fff}
+.stats strong{display:block;font-size:1.5rem;font-weight:800;color:#ffd59e}
+
+/* 评论/点赞区 */
+.actions-bar{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;margin-top:1.8rem}
+.action-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.6rem 1.4rem;
+  font-size:.92rem;cursor:pointer;font-family:inherit;color:var(--ink);transition:.2s;
+  display:inline-flex;align-items:center;gap:.4rem;
+}
+.action-btn:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.action-btn.liked{background:#fdece0;border-color:var(--accent);color:#b35b0a}
+.action-btn.copied{background:#e6f4ea;border-color:#34a853;color:#1e7e34}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1b2a38;color:#fff;padding:.7rem 1.4rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:0 8px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.4rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.15rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:.3s;z-index:120;box-shadow:var(--shadow);
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:#153a5b}
+
+/* 作者弹窗 */
+.modal{
+  position:fixed;inset:0;background:rgba(15,30,48,.55);display:none;align-items:center;justify-content:center;
+  z-index:300;padding:1rem;
+}
+.modal.show{display:flex}
+.modal-box{background:#fff;border-radius:var(--radius);max-width:480px;width:100%;padding:1.8rem;position:relative;box-shadow:0 20px 50px rgba(0,0,0,.3)}
+.modal-box h3{color:var(--brand);margin-bottom:.8rem}
+.modal-box p{font-size:.93rem;color:var(--muted);margin-bottom:.6rem}
+.modal-close{
+  position:absolute;top:.7rem;right:.8rem;background:none;border:none;font-size:1.3rem;cursor:pointer;color:var(--muted);line-height:1;
+}
+.modal-close:hover{color:var(--ink)}
+
+/* 页脚 */
+footer{background:#153a5b;color:#bcd4e9;padding:2.8rem 0 1.4rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+footer h4{color:#fff;font-size:1rem;margin-bottom:.8rem}
+footer ul{list-style:none}
+footer li{margin-bottom:.5rem}
+footer a{color:#bcd4e9}
+footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.15);padding-top:1.2rem;text-align:center;font-size:.82rem;color:#8fb1cd}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero .container{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .poster-list{grid-template-columns:repeat(3,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  nav ul{
+    display:none;position:absolute;top:100%;left:0;right:0;background:#fff;
+    flex-direction:column;padding:1rem 1.4rem;gap:.9rem;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+  }
+  nav ul.open{display:flex}
+  .nav-toggle{display:block}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .poster-list{grid-template-columns:repeat(2,1fr);gap:.9rem}
+  .hero{padding:2.4rem 0}
+  .btn-ghost{margin-left:0;margin-top:.7rem}
+  section{padding:2.4rem 0}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  body{font-size:15px}
+  .poster-list{grid-template-columns:1fr 1fr}
+  .logo{font-size:1.1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>yy322top免费电影 · 高清影视在线观看指南</span>
+    <span>整理更新于 2026/12/3</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo">yy322top免费电影</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">☰ 菜单</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#picks">影片推荐</a></li>
+        <li><a href="#topics">专题解读</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div>
+        <h1>yy322top免费电影：找到值得一看的高清影视内容</h1>
+        <p>从片单整理到观影体验说明，我们把免费电影相关的实用信息集中在这里。无论是想快速挑选一部合口味的影片，还是了解在线观看时需要注意的细节，都能在本页找到清晰的指引。</p>
+        <div class="hero-tags">
+          <span>高清影视</span>
+          <span>免费电影</span>
+          <span>片单推荐</span>
+          <span>观影指南</span>
+        </div>
+        <a href="#picks" class="btn btn-primary">浏览推荐片单</a>
+        <a href="#guide" class="btn btn-ghost">了解观看方式</a>
+      </div>
+      <aside class="hero-card">
+        <h3>本周关注方向</h3>
+        <ul>
+          <li>都市剧情片：聚焦小人物生活的现实题材</li>
+          <li>悬疑推理片：节奏紧凑的叙事型影片</li>
+          <li>家庭温情片：适合周末共赏的轻松选择</li>
+          <li>纪录片：自然与人文视角的深度观察</li>
+        </ul>
+      </aside>
+      <div class="stats" style="grid-column:1/-1">
+        <div><strong>12+</strong>主题片单</div>
+        <div><strong>260+</strong>影片条目</div>
+        <div><strong>8</strong>类题材分类</div>
+        <div><strong>每日</strong>内容维护</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观影指南 -->
+  <section id="guide">
+    <div class="container">
+      <div class="section-head">
+        <h2>免费电影在线观看实用指南</h2>
+        <p>第一次接触在线影视内容时，最常遇到的问题往往不是“看什么”，而是“怎么看更顺畅”。下面从设备、网络、片源识别三个角度，把与免费电影观看相关的要点讲清楚。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">设备准备</span>
+          <h3>手机、平板与电视的多端适配</h3>
+          <p>手机适合碎片时间的短时观看，横屏后视野更宽；平板在便携与画面之间取得平衡，适合睡前或通勤途中；大屏电视则更适合家庭共赏，观看距离建议保持在屏幕高度的三倍左右。不同设备切换时，记得留意音量与亮度设置，避免画面过亮造成视觉疲劳。</p>
+        </article>
+        <article class="card">
+          <span class="tag">网络环境</span>
+          <h3>播放流畅度与画质选择</h3>
+          <p>在线观看免费电影时，网络稳定性直接决定观感。若出现频繁缓冲，可先关闭后台下载任务，再尝试切换清晰度档位。家用宽带在多人同时使用时，建议优先保证视频设备的带宽。无线连接下，靠近路由器或使用有线连接，往往能明显减少卡顿。</p>
+        </article>
+        <article class="card">
+          <span class="tag">片源识别</span>
+          <h3>如何判断内容是否值得点开</h3>
+          <p>浏览影片信息时，可以先看简介、年份、时长与题材标签是否匹配自己的偏好，再决定是否观看。对于来源不明的页面，应保持谨慎，不随意填写个人信息。正规渠道通常有清晰的说明与分类，这也是判断内容可靠度的一个直观参考。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 影片推荐 + 筛选 + 搜索 -->
+  <section id="picks">
+    <div class="container">
+      <div class="section-head">
+        <h2>分题材影片推荐片单</h2>
+        <p>下面这份片单围绕免费电影常见题材整理，配合搜索与标签筛选使用，可以更快定位到想看的方向。片单中的介绍侧重观影体验与题材特点，方便在挑选时做参考。</p>
+      </div>
+
+      <div class="search-box">
+        <input type="search" id="movieSearch" placeholder="搜索影片名称或题材，如：悬疑、家庭" aria-label="搜索影片">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <p class="search-hint" id="searchHint" role="status" aria-live="polite"></p>
+
+      <div class="filters" id="filters">
+        <button class="active" data-cat="all">全部</button>
+        <button data-cat="剧情">剧情</button>
+        <button data-cat="悬疑">悬疑</button>
+        <button data-cat="家庭">家庭</button>
+        <button data-cat="纪录">纪录</button>
+        <button data-cat="喜剧">喜剧</button>
+      </div>
+
+      <div class="poster-list" id="posterList">
+        <article class="poster" data-cat="剧情" data-name="长街灯火">
+          <button class="fav" aria-label="收藏长街灯火" title="收藏">♡</button>
+          <figure><img src="https://picsum.photos/seed/movie01/400/533" alt="剧情片长街灯火城市夜景氛围海报" loading="lazy"></figure>
+          <div class="p-body">
+            <h3>长街灯火</h3>
+            <p>剧情 · 2024 · 城市生活</p>
+          </div>
+        </article>
+        <article class="poster" data-cat="悬疑" data-name="雾中来信">
+          <button class="fav" aria-label="收藏雾中来信" title="收藏">♡</button>
+          <figure><img src="https://picsum.photos/seed/movie02/400/533" alt="悬疑片雾中来信雾气森林悬疑氛围海报" loading="lazy"></figure>
+          <div class="p-body">
+            <h3>雾中来信</h3>
+            <p>悬疑 · 2023 · 推理叙事</p>
+          </div>
+        </article>
+        <article class="poster" data-cat="家庭" data-name="周末的餐桌">
+          <button class="fav" aria-label="收藏周末的餐桌" title="收藏">♡</button>
+          <figure><img src="https://picsum.photos/seed/movie03/400/533" alt="家庭片周末的餐桌温馨厨房场景海报" loading="lazy"></figure>
+          <div class="p-body">
+            <h3>周末的餐桌</h3>
+            <p>家庭 · 2025 · 温情日常</p>
+          </div>
+        </article>
+        <article class="poster" data-cat="纪录" data-name="山海之间">
+          <button class="fav" aria-label="收藏山海之间" title="收藏">♡</button>
+          <figure><img src="https://picsum.photos/seed/movie04/400/533" alt="纪录片山海之间海岸山脉自然风光海报" loading="lazy"></figure>
+          <div class="p-body">
+            <h3>山海之间</h3>
+            <p>纪录 · 2024 · 自然人文</p>
+          </div>
+        </article>
+        <article class="poster" data-cat="喜剧" data-name="临时搭档">
+          <button class="fav" aria-label="收藏临时搭档" title="收藏">♡</button>
+          <figure><img src="https://picsum.photos/seed/movie05/400/533" alt="喜剧片临时搭档轻松搞笑城市街头海报" loading="lazy"></figure>
+          <div class="p-body">
+            <h3>临时搭档</h3>
+            <p>喜剧 · 2022 · 轻松解压</p>
+          </div>
+        </article>
+        <article class="poster" data-cat="剧情" data-name="回声小镇">
+          <button class="fav" aria-label="收藏回声小镇" title="收藏">♡</button>
+          <figure><img src="https://picsum.photos/seed/movie06/400/533" alt="剧情片回声小镇安静小镇街道海报" loading="lazy"></figure>
+          <div class="p-body">
+            <h3>回声小镇</h3>
+            <p>剧情 · 2025 · 成长叙事</p>
+          </div>
+        </article>
+        <article class="poster" data-cat="悬疑" data-name="十二点零七分">
+          <button class="fav" aria-label="收藏十二点零七分" title="收藏">♡</button>
+          <figure><img src="https://picsum.photos/seed/movie07/400/533" alt="悬疑片十二点零七分钟表暗色系海报" loading="lazy"></figure>
+          <div class="p-body">
+            <h3>十二点零七分</h3>
+            <p>悬疑 · 2024 · 时间谜题</p>
+          </div>
+        </article>
+        <article class="poster" data-cat="家庭" data-name="外婆的收音机">
+          <button class="fav" aria-label="收藏外婆的收音机" title="收藏">♡</button>
+          <figure><img src="https://picsum.photos/seed/movie08/400/533" alt="家庭片外婆的收音机老式收音机怀旧海报" loading="lazy"></figure>
+          <div class="p-body">
+            <h3>外婆的收音机</h3>
+            <p>家庭 · 2023 · 代际情感</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="actions-bar">
+        <button class="action-btn" id="likeBtn" aria-pressed="false">👍 点赞 <span id="likeCount">128</span></button>
+        <button class="action-btn" id="copyBtn">🔗 复制本页链接</button>
+        <button class="action-btn" id="authorBtn">👤 内容作者</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 专题解读 -->
+  <section id="topics">
+    <div class="container">
+      <div class="section-head">
+        <h2>影视专题与内容解读</h2>
+        <p>挑选免费电影时，理解题材背后的叙事方式，能让观看更有收获。以下专题从不同角度展开，帮助建立自己的选片思路。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <span class="tag">题材观察</span>
+          <h3>现实题材为什么越来越受欢迎</h3>
+          <p>近年的影视作品中，贴近日常生活的现实题材占比明显上升。这类影片往往不依赖宏大场面，而是通过细腻的人物关系与生活细节打动观众。对于习惯快节奏内容的观众来说，现实题材的观看门槛并不高，反而更容易产生共鸣。挑选时可以先关注影片的叙事节奏，若简介中强调“日常”“成长”“家庭”等关键词，通常节奏相对舒缓，适合放松时观看。</p>
+        </article>
+        <article class="card">
+          <span class="tag">观看技巧</span>
+          <h3>悬疑片的正确打开方式</h3>
+          <p>悬疑类影片的魅力在于信息释放的节奏。观看时建议尽量减少暂停与快进，以免错过关键线索。若影片采用多线叙事，可以在开头几分钟留意人物关系，后续理解会更顺畅。对于喜欢反复推敲的观众，第一遍专注剧情、第二遍关注细节，是较为常见的观看方式。需要提醒的是，悬疑片并不等同于惊悚片，挑选时可先阅读简介，确认氛围是否符合自己的接受范围。</p>
+        </article>
+        <article class="card">
+          <span class="tag">家庭共赏</span>
+          <h3>适合全家一起看的影片特征</h3>
+          <p>家庭共赏的影片通常具备几个共同点：情节清晰、冲突温和、价值观积极。挑选时可以优先考虑时长在九十分钟左右的作品，避免过长导致注意力分散。画面色调明亮、配乐舒缓的影片，也更容易被不同年龄段的观众接受。如果家中有小朋友，建议提前浏览简介，确认没有过于激烈的场景。</p>
+        </article>
+        <article class="card">
+          <span class="tag">纪录视角</span>
+          <h3>纪录片如何拓展观影边界</h3>
+          <p>纪录片以真实素材为基础，带领观众进入平时难以接触的领域。自然类纪录片适合在大屏上观看，画面细节丰富；人文类纪录片则更适合安静环境，便于跟随叙述节奏思考。观看纪录片时，不妨把注意力放在拍摄视角与叙事结构上，这也是理解内容表达方式的重要途径。</p>
+        </article>
+        <article class="card">
+          <span class="tag">片单方法</span>
+          <h3>建立属于自己的观影清单</h3>
+          <p>面对数量庞大的影视内容，建立片单是提升效率的好方法。可以按题材、时长、心情三个维度做简单分类，例如“通勤短时段”“周末长片”“轻松解压”。每看完一部，记录一句简短感受，长期积累后，会逐渐形成更清晰的个人偏好。片单不必复杂，关键是坚持更新。</p>
+        </article>
+        <article class="card">
+          <span class="tag">体验优化</span>
+          <h3>提升在线观看舒适度的细节</h3>
+          <p>观看环境对体验的影响常被忽略。夜间观看时，适当降低屏幕亮度并保留柔和的环境光，有助于减轻眼睛负担。使用耳机时，音量控制在能听清对白即可。长时间观看建议每隔一段时间起身活动，保持良好的观看习惯，才能更好地享受影视内容带来的乐趣。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>免费电影常见问题</h2>
+        <p>围绕在线观看与片单挑选，整理了几个高频问题，点击标题即可展开查看。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在线观看免费电影需要注意什么？<span class="ico">+</span></button>
+          <div class="faq-a"><p>建议优先选择说明清晰、分类规范的页面，避免在来源不明的网站上填写个人敏感信息。观看前确认设备电量与网络状态，减少中途中断的情况。对于画质与音量的设置，可按观看环境调整，以获得更舒适的体验。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断一部影片是否适合自己？<span class="ico">+</span></button>
+          <div class="faq-a"><p>可以先看题材标签、时长与简介关键词。若简介中出现“温情”“家庭”“成长”，通常节奏偏缓；出现“推理”“谜题”“线索”，则多为叙事紧凑的类型。结合自己当下的心情与可支配时间做选择，比盲目跟风更有效。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">片单多久更新一次？<span class="ico">+</span></button>
+          <div class="faq-a"><p>本页片单按题材持续整理，通常每周补充新的影片条目，并同步调整推荐顺序。若你关注的题材暂时没有合适内容，可以过一段时间再回来查看，或使用页面上的搜索框按关键词查找。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">搜索没有结果怎么办？<span class="ico">+</span></button>
+          <div class="faq-a"><p>可以先尝试更短的关键词，或改用题材名称搜索，例如“悬疑”“家庭”。若仍然没有匹配结果，说明当前片单中暂无对应内容，可浏览全部片单或切换题材筛选，看看是否有相近类型的选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏的影片会保存在哪里？<span class="ico">+</span></button>
+          <div class="faq-a"><p>页面上的收藏按钮用于标记你感兴趣的影片，状态会在当前浏览过程中保留，方便快速识别。刷新页面后状态可能重置，建议同时记录片名，形成自己的观影清单。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于我们 -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-head">
+        <h2>关于 yy322top免费电影</h2>
+        <p>我们专注于整理影视观看相关的实用信息，以清晰的结构呈现片单、题材解读与观看建议，帮助影迷更高效地找到想看的内容。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>内容定位</h3>
+          <p>围绕免费电影与高清影视主题，提供片单整理、题材解读和观看指南，内容以实用性为主，力求让每一次浏览都有明确收获。</p>
+        </article>
+        <article class="card">
+          <h3>更新节奏</h3>
+          <p>片单与专题内容保持定期维护，结合近期关注方向调整推荐顺序。页面信息以清晰易懂为原则，避免冗余描述。</p>
+        </article>
+        <article class="card">
+          <h3>使用建议</h3>
+          <p>建议结合搜索与标签筛选使用本页，先明确题材偏好，再浏览具体条目。遇到感兴趣的内容，可通过收藏按钮做标记，方便回看。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>yy322top免费电影</h4>
+        <p>高清影视在线观看指南与片单整理，帮助影迷在有限时间里找到更合口味的内容。页面内容持续维护，欢迎常回来看看。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#picks">影片推荐</a></li>
+          <li><a href="#topics">专题解读</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门题材</h4>
+        <ul>
+          <li><a href="#picks">剧情片推荐</a></li>
+          <li><a href="#picks">悬疑片推荐</a></li>
+          <li><a href="#picks">家庭片推荐</a></li>
+          <li><a href="#picks">纪录片推荐</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容说明</h4>
+        <ul>
+          <li>片单信息仅供参考</li>
+          <li>观影请选择正规渠道</li>
+          <li>页面更新于 2026/12/3</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 yy322top免费电影 · 影视观看指南 · 内容仅供参考
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="关闭">×</button>
+    <h3 id="authorTitle">内容作者</h3>
+    <p>本页片单与专题内容由影视内容整理小组维护，长期关注剧情、悬疑、家庭与纪录片等题材，致力于用简洁清晰的方式呈现观影参考信息。</p>
+    <p>内容以实用性为导向，定期根据题材热度与观众反馈调整推荐顺序。若你对片单有建议，欢迎通过页面反馈渠道提出。</p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "yy322top免费电影",
+  "url": "https://yy322top.example.com/",
+  "description": "整理高清影视在线观看指南与热门影片推荐，帮助影迷快速找到想看的免费电影内容。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "yy322top免费电影"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var ul = mainNav.querySelector('ul');
+    var open = ul.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '× 关闭' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      var ul = mainNav.querySelector('ul');
+      ul.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){
+      copyBtn.classList.add('copied');
+      copyBtn.textContent = '✓ 已复制链接';
+      showToast('链接已复制到剪贴板');
+      setTimeout(function(){
+        copyBtn.classList.remove('copied');
+        copyBtn.textContent = '🔗 复制本页链接';
+      }, 2200);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallbackCopy(url, done); });
+    } else {
+      fallbackCopy(url, done);
+    }
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); cb(); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 作者弹窗 */
+  var authorBtn = document.getElementById('authorBtn');
+  var authorModal = document.getElementById('authorModal');
+  var modalClose = document.getElementById('modalClose');
+  authorBtn.addEventListener('click', function(){ authorModal.classList.add('show'); });
+  modalClose.addEventListener('click', function(){ authorModal.classList.remove('show'); });
+  authorModal.addEventListener('click', function(e){
+    if(e.target === authorModal) authorModal.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') authorModal.classList.remove('show');
+  });
+
+  /* 收藏状态 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '♥' : '♡';
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      var card = btn.closest('.poster');
+      var name = card ? card.getAttribute('data-name') : '影片';
+      showToast(on ? '已收藏《' + name + '》' : '已取消收藏《' + name + '》');
+    });
+  });
+
+  /* 标签筛选 */
+  var filters = document.getElementById('filters');
+  var posters = Array.prototype.slice.call(document.querySelectorAll('.poster'));
+  var currentCat = 'all';
+  filters.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+    filters.querySelectorAll('button').forEach(function(b){ b.classList.remove('active'); });
+    btn.classList.add('active');
+    currentCat = btn.getAttribute('data-cat');
+    applyFilter();
+  });
+
+  /* 搜索 */
+  var searchInput = document.getElementById('movieSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchHint = document.getElementById('searchHint');
+  var currentKeyword = '';
+
+  function applyFilter(){
+    var kw = currentKeyword.trim().toLowerCase();
+    var visible = 0;
+    posters.forEach(function(p){
+      var cat = p.getAttribute('data-cat');
+      var name = (p.getAttribute('data-name') || '').toLowerCase();
+      var catMatch = currentCat === 'all' || cat === currentCat;
+      var kwMatch = kw === '' || name.indexOf(kw) > -1 || cat.toLowerCase().indexOf(kw) > -1;
+      var show = catMatch && kwMatch;
+      p.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(kw !== '' || currentCat !== 'all'){
+      searchHint.textContent = '共找到 ' + visible + ' 部符合条件的影片';
+    } else {
+      searchHint.textContent = '';
+    }
+  }
+
+  function doSearch(){
+    currentKeyword = searchInput.value;
+    applyFilter();
+    if(currentKeyword.trim() !== '' && searchHint.textContent.indexOf('0 部') > -1){
+      showToast('暂无匹配影片，试试其他关键词');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value === ''){ doSearch(); }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var answer = item.querySelector('.faq-a');
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(it){
+        it.classList.remove('open');
+        it.querySelector('.faq-a').style.maxHeight = '0px';
+        it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        answer.style.maxHeight = answer.scrollHeight + 'px';
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+  </html>
